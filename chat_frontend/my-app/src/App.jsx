@@ -14,7 +14,7 @@ import {
   updateProfilePhoto,
 } from './api';
 
-const WS_BASE = 'ws://127.0.0.1:8000';
+const WS_BASE = import.meta.env.VITE_WS_URL || 'wss://newchatapp-1qwq.onrender.com';
 
 function App() {
   const [token, setToken] = useState(null);
