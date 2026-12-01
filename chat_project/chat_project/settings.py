@@ -15,7 +15,9 @@ SECRET_KEY = os.getenv("DJANGO_SECRET_KEY", "change-this-in-production-very-secr
 
 DEBUG = True
 
-ALLOWED_HOSTS = ["localhost", "127.0.0.1", "13.50.236.152"]
+ALLOWED_HOSTS = ["localhost", "127.0.0.1", "13.50.236.152", ".onrender.com"]
+if os.getenv("RENDER_EXTERNAL_HOSTNAME"):
+    ALLOWED_HOSTS.append(os.getenv("RENDER_EXTERNAL_HOSTNAME"))
 
 STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"

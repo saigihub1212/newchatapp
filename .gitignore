@@ -1,0 +1,19 @@
+# Environment variables
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3-journal
+env/
+.venv/
+venv/
+
+# Django static/build artifacts
+staticfiles/
+
+# Node / Frontend
+node_modules/
+dist/
